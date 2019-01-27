@@ -1,4 +1,7 @@
 ## Cplex:
+
+> ** for now cplex not work with python 3.7, so install python 3.6 and use him in any futures installation**
+
 the easiest way to install cplex is to use anaconda environment.
 if you haven't anaconda, please install it:
 * https://www.anaconda.com/
