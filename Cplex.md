@@ -1,4 +1,4 @@
-### A MILP equations example and how to convert it to cplex parameters:
+### A LP equations example and how to convert it to Cplex parameters:
  
 object equation:
 * maximize 9 x0 + 5 x1 + 6 x2 + 4 x3
