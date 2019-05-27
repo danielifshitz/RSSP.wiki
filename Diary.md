@@ -2,6 +2,11 @@ Welcome to the RSSP Diary!
 
 | Date | Topic | content |
 | ------------- | ------------- | ------------- |
+| 26.05.19 | meeting with Inessa and Gabi | We were asked to add genetic algorithm |
+| 19.05.19 | boundaries | Presentation of the new achievements |
+| 12.05.19 | meeting with Inessa and Gabi | finding tight boundaries |
+| 28.04.19 | Data Collection | start solving problems on our environment |
+| 09.04.19 | semester 2 | Discussion about the continuation of the project |
 | 18.02.19 | Alpha Report | comments about the report |
 | 11.02.19 | meeting with Inessa and Gabi | initial results and discuss about the integration of SP |
 | 28.01.19 | Cplex | we talked about the numner of iterations&nodes that the cplex create when he solves the problems |
