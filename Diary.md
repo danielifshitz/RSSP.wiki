@@ -2,6 +2,9 @@ Welcome to the RSSP Diary!
 
 | Date | Topic | content |
 | ------------- | ------------- | ------------- |
+| 26.06.19 | meeting with Yehuda | Summary and comments about the report |
+| 16.06.19 | meeting with Inessa and Gabi | Summary and statistics |
+| 02.06.19 | meeting with Inessa and Gabi | Emphasis on testing program |
 | 26.05.19 | meeting with Inessa and Gabi | We were asked to add genetic algorithm |
 | 19.05.19 | boundaries | Presentation of the new achievements |
 | 12.05.19 | meeting with Inessa and Gabi | finding tight boundaries |
