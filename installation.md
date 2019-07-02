@@ -11,7 +11,3 @@ after the anaconda has been installed, in the console, run the next command:
 
 more info you can find on this site
 * https://developer.ibm.com/docloud/blog/2017/01/23/cplex-python-now-available-anaconda-cloud/
-
-
-## Lindo
-...
