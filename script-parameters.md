@@ -18,10 +18,10 @@ if selected, the script will use the Cplex platform to solve the problem/s witho
 
 4) calculating UB - optional parameter.<br>
 '--ub' in the command line.<br>
-there are 3 options of UB
-a. greedy
-b. GA
-c. greedy + GA
+there are 3 options of UB:<br>
+a. greedy<br>
+b. GA<br>
+c. greedy + GA<br>
 
 5) SP - optional parameter.<br>
 '--sp' in the command line.<br>
