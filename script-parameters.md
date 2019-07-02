@@ -1,12 +1,22 @@
-the script have # type of parameters:
+to run the script, write in the command line: python3 rssp.py [parameters]<br>
+the script have # parameters:
 1) problem numbers - required parameter.<br>
 '-p' or '--problem_number' in the command line.<br>
 the number can be pass separate by comma and sequence numbers can be pass with "-".<br>
-example: -p "1, 3, 5-8, 10" 
+example: -p "1, 3, 5-8, 10".<br>
 the script will solve the 1,3,5,6,7,8,10 problems.<br>
 
 2) disable graph - optional parameter.<br>
-'-g' or "--graph_solution" in the command line.<br>
+'-g' or '--graph_solution' in the command line.<br>
+this flag will disable the output graph.<br>
+used when only the data requireds<br>
+
+3) Cplex integer solution - optional parameter.<br>
+'-c' or '--cplex_auto_solution' in the command line.<br>
+if selected, the script will use the Cplex platform to solve the problem/s without our B&B algorithm.<br>
+* cplex solution influenced by the Xi,m,r,ls order.<br>
+
+4) 
 
 parser.add_argument('--ub', choices=['ga', 'greedy', 'both'],
         help='run 4 GA or/and 4 different greedy algorithm to calculate problems UB')
@@ -24,7 +34,5 @@ parser.add_argument('--ub', choices=['ga', 'greedy', 'both'],
         help='try initialze every resources lables one by one')
     parser.add_argument('--sp', action='store_true',
         help='divide the problem to SP\'s')
-    parser.add_argument('-g', "--graph_solution", action='store_false',
-        help='disable the show of the solution with graphs')
     parser.add_argument('-a', "--all_flags", action='store_true',
         help='for each every selected problem run all 16 options')
