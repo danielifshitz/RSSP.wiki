@@ -1,5 +1,5 @@
 to run the script, write in the command line: python3 rssp.py [parameters]<br>
-the script have # parameters:
+the script have 9 parameters:
 1) problem numbers - required parameter.<br>
 '-p' or '--problem_number' in the command line.<br>
 the number can be pass separate by comma and sequence numbers can be pass with "-".<br>
