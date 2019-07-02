@@ -1,6 +1,11 @@
 the script have # type of parameters:
-1) problem number - required parameter.<br>
-&emsp aa
+1) problem numbers - required parameter.<br>
+'-p' or '--problem_number' in the command line<br>
+the number can be pass separate by comma and sequence numbers can be pass with "-".
+example: -p "1, 3, 5-8, 10"
+the script will solve the 1,3,5,6,7,8,10 problems.
+
+2) aaa
 
 parser.add_argument('--ub', choices=['ga', 'greedy', 'both'],
         help='run 4 GA or/and 4 different greedy algorithm to calculate problems UB')
