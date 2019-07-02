@@ -1,6 +1,6 @@
 the script have # type of parameters:
-1) problem number - required parameter.
-\t aa
+1) problem number - required parameter.<br>
+&emsp aa
 
 parser.add_argument('--ub', choices=['ga', 'greedy', 'both'],
         help='run 4 GA or/and 4 different greedy algorithm to calculate problems UB')
