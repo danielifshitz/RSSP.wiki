@@ -14,7 +14,7 @@ used when only the data requireds<br>
 3) Cplex integer solution - optional parameter.<br>
 '-c' or '--cplex_auto_solution' in the command line.<br>
 if selected, the script will use the Cplex platform to solve the problem/s without our B&B algorithm.<br>
-* cplex solution influenced by the Xi,m,r,ls order.<br>
+** cplex solution influenced by the Xi,m,r,ls order.<br>
 
 4) 
 
