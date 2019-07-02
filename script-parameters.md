@@ -14,9 +14,22 @@ used when only the data requireds<br>
 3) Cplex integer solution - optional parameter.<br>
 '-c' or '--cplex_auto_solution' in the command line.<br>
 if selected, the script will use the Cplex platform to solve the problem/s without our B&B algorithm.<br>
-** cplex solution influenced by the Xi,m,r,ls order.<br>
+** cplex solution can be influenced by the Xi,m,r,ls order.<br>
 
-4) 
+4) calculating UB - optional parameter.<br>
+'--ub' in the command line.<br>
+there are 3 options of UB
+a. greedy
+b. GA
+c. greedy + GA
+
+5) SP - optional parameter.<br>
+'--sp' in the command line.<br>
+this flag will use the SP method in the B&B algorithm.<br>
+
+6) open by labels - optional parameter.<br>
+'-l' or '--init_resource_by_labels' in the command line.<br>
+if selected, the node in the B&B tree will create |Lr| sons, according to the selected Xi,m,r,l.<br>
 
 parser.add_argument('--ub', choices=['ga', 'greedy', 'both'],
         help='run 4 GA or/and 4 different greedy algorithm to calculate problems UB')
@@ -28,11 +41,5 @@ parser.add_argument('--ub', choices=['ga', 'greedy', 'both'],
         help='sort Xi,m,r,l by resources')
     resources_parser.add_argument('-r', '--reverse', action='store_true',
         help='use reverse sort of the resources')
-    parser.add_argument('-c', '--cplex_auto_solution', action='store_true',
-        help='use cplex librarys for full MILP solution')
-    parser.add_argument('-l', '--init_resource_by_labels', action='store_true',
-        help='try initialze every resources lables one by one')
-    parser.add_argument('--sp', action='store_true',
-        help='divide the problem to SP\'s')
     parser.add_argument('-a', "--all_flags", action='store_true',
         help='for each every selected problem run all 16 options')
