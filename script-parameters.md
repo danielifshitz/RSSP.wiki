@@ -2,7 +2,7 @@ the script have # type of parameters:
 1) problem numbers - required parameter.<br>
 '-p' or '--problem_number' in the command line.<br>
 the number can be pass separate by comma and sequence numbers can be pass with "-".<br>
-example: -p "1, 3, 5-8, 10"<br>
+example: -p "1, 3, 5-8, 10" 
 the script will solve the 1,3,5,6,7,8,10 problems.<br>
 
 2) disable graph - optional parameter.<br>
